@@ -10,7 +10,7 @@
 `quantity`
  
 ## Модель
-`LinearRegression with preprocessing Pipeline`
+`linear with preprocessing Pipeline`
  
 ## Числовые признаки
 ['price', 'discount', 'month', 'day', 'dayofweek', 'is_weekend']
